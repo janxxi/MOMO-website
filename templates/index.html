@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOMO Daycare & Tuition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">MOMO<span>♥</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#about">About Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#services" class="nav-btn">Enrol Now ↗</a>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <span class="pill">♥ A HAPPY PLACE TO LEARN & GROW</span>
+
+        <h1>
+            MOMO<br>
+            <span>Daycare & Tuition</span>
+        </h1>
+
+        <p class="hero-desc">
+            Where little minds blossom, big dreams begin and every
+            child is welcomed with love, care and learning.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="btn-primary">Explore Our Classes →</a>
+            <a href="#services" class="btn-outline">Register Your Child</a>
+        </div>
+
+        <div class="hero-features">
+            <div>♥ Caring Environment</div>
+            <div>✦ Fun Learning</div>
+            <div>★ Growing Together</div>
+        </div>
+    </div>
+
+    <div class="hero-art">
+        <div class="art-circle"></div>
+        <div class="floating-star star1">✦</div>
+        <div class="floating-star star2">★</div>
+        <div class="floating-star star3">✿</div>
+
+        <svg class="main-illustration" viewBox="0 0 600 500"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <rect x="45" y="70" width="500" height="370" rx="40"
+                  fill="#FFF0D9"/>
+
+            <rect x="85" y="100" width="180" height="155" rx="18"
+                  fill="#B9E6DD"/>
+            <rect x="100" y="115" width="150" height="125" rx="10"
+                  fill="#E5FFF7"/>
+            <line x1="175" y1="115" x2="175" y2="240"
+                  stroke="#FFFFFF" stroke-width="10"/>
+            <line x1="100" y1="175" x2="250" y2="175"
+                  stroke="#FFFFFF" stroke-width="10"/>
+
+            <circle cx="130" cy="140" r="20" fill="#FFD56A"/>
+            <path d="M110 225 Q120 190 140 225" fill="#70C6A4"/>
+
+            <rect x="340" y="110" width="150" height="140" rx="15"
+                  fill="#F7D4E1"/>
+            <rect x="355" y="125" width="120" height="110" rx="10"
+                  fill="#FFF9FC"/>
+            <text x="375" y="165" font-size="30" fill="#E58BA6">A B C</text>
+            <text x="375" y="200" font-size="25" fill="#E58BA6">1 2 3</text>
+
+            <ellipse cx="300" cy="420" rx="170" ry="20" fill="#E8CFAF"/>
+
+            <!-- Teacher -->
+            <circle cx="285" cy="190" r="70" fill="#8B5339"/>
+            <circle cx="285" cy="205" r="58" fill="#F5C9A5"/>
+
+            <path d="M215 185 Q215 105 285 120 Q350 110 360 185
+                     L345 150 Q310 115 245 150 Z"
+                  fill="#5D3529"/>
+            <path d="M225 205 Q200 245 230 270" stroke="#5D3529"
+                  stroke-width="20" fill="none" stroke-linecap="round"/>
+            <path d="M345 205 Q370 245 340 270" stroke="#5D3529"
+                  stroke-width="20" fill="none" stroke-linecap="round"/>
+
+            <circle cx="265" cy="200" r="6" fill="#54372C"/>
+            <circle cx="305" cy="200" r="6" fill="#54372C"/>
+            <path d="M270 225 Q285 240 300 225" stroke="#B45F54"
+                  stroke-width="5" fill="none" stroke-linecap="round"/>
+
+            <rect x="235" y="260" width="100" height="130" rx="35"
+                  fill="#E889A4"/>
+            <path d="M235 290 Q195 310 210 345" stroke="#F5C9A5"
+                  stroke-width="25" fill="none" stroke-linecap="round"/>
+            <path d="M335 290 Q365 310 380 275" stroke="#F5C9A5"
+                  stroke-width="25" fill="none" stroke-linecap="round"/>
+
+            <rect x="240" y="380" width="35" height="50" rx="15"
+                  fill="#55435C"/>
+            <rect x="300" y="380" width="35" height="50" rx="15"
+                  fill="#55435C"/>
+
+            <!-- Child left -->
+            <circle cx="160" cy="300" r="45" fill="#E6B58E"/>
+            <path d="M120 300 Q115 245 160 255 Q195 255 200 300
+                     L185 275 Q150 265 130 285 Z"
+                  fill="#5B3828"/>
+            <circle cx="145" cy="305" r="5" fill="#55362C"/>
+            <circle cx="175" cy="305" r="5" fill="#55362C"/>
+            <path d="M145 325 Q160 338 175 325" stroke="#A95C52"
+                  stroke-width="4" fill="none"/>
+            <rect x="120" y="350" width="80" height="85" rx="25"
+                  fill="#8DC6E9"/>
+            <path d="M120 370 L90 395" stroke="#E6B58E"
+                  stroke-width="20" stroke-linecap="round"/>
+            <path d="M200 370 L225 390" stroke="#E6B58E"
+                  stroke-width="20" stroke-linecap="round"/>
+
+            <!-- Child right -->
+            <circle cx="430" cy="300" r="45" fill="#D69C72"/>
+            <path d="M390 300 Q385 245 430 255 Q465 255 470 300
+                     L455 275 Q420 265 400 285 Z"
+                  fill="#3E3027"/>
+            <circle cx="415" cy="305" r="5" fill="#55362C"/>
+            <circle cx="445" cy="305" r="5" fill="#55362C"/>
+            <path d="M415 325 Q430 338 445 325" stroke="#A95C52"
+                  stroke-width="4" fill="none"/>
+            <rect x="390" y="350" width="80" height="85" rx="25"
+                  fill="#F4C65B"/>
+            <path d="M390 370 L365 395" stroke="#D69C72"
+                  stroke-width="20" stroke-linecap="round"/>
+            <path d="M470 370 L490 395" stroke="#D69C72"
+                  stroke-width="20" stroke-linecap="round"/>
+
+            <!-- Book -->
+            <rect x="240" y="340" width="90" height="35" rx="5"
+                  fill="#FFFFFF"/>
+            <line x1="285" y1="340" x2="285" y2="375"
+                  stroke="#E8A0B5" stroke-width="3"/>
+
+        </svg>
+    </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="trust-strip">
+    <div>🌈 Learning with love</div>
+    <div>🧸 Safe & caring space</div>
+    <div>📚 Individual attention</div>
+    <div>🎨 Creative activities</div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+
+    <div class="section-title">
+        <span class="section-label">OUR LEARNING PROGRAMS</span>
+        <h2>Little learners, <span>big possibilities!</span></h2>
+        <p>Discover fun-filled classes designed for every growing mind.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <!-- DAYCARE -->
+        <article class="service-card daycare">
+            <div class="service-visual">
+                <div class="visual-emoji">🧸</div>
+                <div class="visual-emoji-small">🌈</div>
+            </div>
+            <h3>Daycare</h3>
+            <p>A loving, safe and playful environment for your little ones.</p>
+            <a href="/register/Daycare">Register for Daycare →</a>
+        </article>
+
+        <!-- TUITION -->
+        <article class="service-card tuition">
+            <div class="service-visual">
+                <div class="visual-emoji">👩🏻‍🏫</div>
+                <div class="visual-emoji-small">📚</div>
+            </div>
+            <h3>Tuition Classes</h3>
+            <p>Guided learning to build academic confidence and skills.</p>
+            <a href="/register/Tuition">Register for Tuition →</a>
+        </article>
+
+        <!-- HINDI -->
+        <article class="service-card hindi">
+            <div class="service-visual">
+                <div class="visual-emoji">📝</div>
+                <div class="visual-emoji-small">🔠</div>
+            </div>
+            <h3>Hindi Classes</h3>
+            <p>Learn Hindi vocabulary, reading and conversation.</p>
+            <a href="/register/Hindi">Register for Hindi →</a>
+        </article>
+
+        <!-- ABACUS -->
+        <article class="service-card abacus">
+            <div class="service-visual">
+                <div class="visual-emoji">🧮</div>
+                <div class="visual-emoji-small">✨</div>
+            </div>
+            <h3>Abacus</h3>
+            <p>Fun number practice for mental maths and concentration.</p>
+            <a href="/register/Abacus">Register for Abacus →</a>
+        </article>
+
+        <!-- PHONICS -->
+        <article class="service-card phonics">
+            <div class="service-visual">
+                <div class="visual-emoji">🔤</div>
+                <div class="visual-emoji-small">🐣</div>
+            </div>
+            <h3>Phonics</h3>
+            <p>Develop early reading and pronunciation skills.</p>
+            <a href="/register/Phonics">Register for Phonics →</a>
+        </article>
+
+        <!-- KEYBOARD -->
+        <article class="service-card music">
+            <div class="service-visual">
+                <div class="visual-emoji">🎹</div>
+                <div class="visual-emoji-small">🎵</div>
+            </div>
+            <h3>Keyboard Classes</h3>
+            <p>Discover music and creativity through keyboard lessons.</p>
+            <a href="/register/Keyboard">Register for Keyboard →</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="about-content">
+        <span class="section-label">A LITTLE ABOUT MOMO</span>
+        <h2>More than a class.<br><span>A place to bloom.</span></h2>
+
+        <p>
+            At MOMO, we believe childhood should be filled with
+            curiosity, creativity, laughter and learning.
+            We provide children with a warm and supportive
+            environment where they feel encouraged to explore.
+        </p>
+
+        <p>
+            From everyday care to academics and creative
+            activities, our goal is to help each child grow
+            with confidence, kindness and joy.
+        </p>
+
+        <div class="about-points">
+            <div>🌼 Loving care for children</div>
+            <div>📖 Supportive learning</div>
+            <div>🎨 Creative experiences</div>
+            <div>🌟 Confidence and growth</div>
+        </div>
+
+        <a href="#services" class="btn-primary">Discover MOMO →</a>
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+
+    <div class="section-title">
+        <span class="section-label">LITTLE MOMENTS, BIG MEMORIES</span>
+        <h2>Learning is <span>fun at MOMO!</span></h2>
+        <p>A peek into the joyful world of children and learning.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <!-- CARTOON 1: CHILDREN PLAYING -->
+        <div class="gallery-item gallery-one">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23FFF0D9'/%3E%3Ccircle cx='110' cy='90' r='40' fill='%23FFD966'/%3E%3Ccircle cx='390' cy='90' r='40' fill='%23B8E0FF'/%3E%3Crect x='60' y='210' width='380' height='100' rx='20' fill='%23A8E6CF'/%3E%3Ccircle cx='180' cy='145' r='45' fill='%23F5C49A'/%3E%3Cpath d='M140 135 Q140 85 185 100 Q215 110 220 145' fill='%236B4226'/%3E%3Ccircle cx='165' cy='145' r='5'/%3E%3Ccircle cx='195' cy='145' r='5'/%3E%3Cpath d='M170 165 Q180 180 195 165' fill='none' stroke='%23D65A5A' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='145' y='190' width='70' height='90' rx='15' fill='%23FF8B94'/%3E%3Crect x='150' y='270' width='20' height='45' rx='8' fill='%236B4226'/%3E%3Crect x='190' y='270' width='20' height='45' rx='8' fill='%236B4226'/%3E%3Ccircle cx='320' cy='145' r='45' fill='%23E9B58C'/%3E%3Cpath d='M280 140 Q280 95 325 100 Q355 110 360 145' fill='%233B2921'/%3E%3Ccircle cx='305' cy='145' r='5'/%3E%3Ccircle cx='335' cy='145' r='5'/%3E%3Cpath d='M310 165 Q320 180 335 165' fill='none' stroke='%23D65A5A' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='285' y='190' width='70' height='90' rx='15' fill='%235D9CEC'/%3E%3Crect x='290' y='270' width='20' height='45' rx='8' fill='%236B4226'/%3E%3Crect x='330' y='270' width='20' height='45' rx='8' fill='%236B4226'/%3E%3C/svg%3E"
+                 alt="Cartoon children playing together">
+            <div class="gallery-caption">Happy little learners</div>
+        </div>
+
+        <!-- CARTOON 2: TEACHER TEACHING -->
+        <div class="gallery-item gallery-two">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23E4F4FF'/%3E%3Crect x='60' y='45' width='380' height='170' rx='15' fill='%2395D5B2'/%3E%3Crect x='85' y='65' width='330' height='130' rx='10' fill='%23FFFFFF'/%3E%3Ctext x='250' y='115' font-size='35' text-anchor='middle' fill='%235D9CEC' font-family='Arial' font-weight='bold'%3EABC%3C/text%3E%3Ctext x='250' y='155' font-size='22' text-anchor='middle' fill='%23FF8B94' font-family='Arial'%3ELearn and Play!%3C/text%3E%3Ccircle cx='140' cy='250' r='40' fill='%23F5C49A'/%3E%3Cpath d='M105 245 Q105 205 145 210 Q170 220 175 245' fill='%236B4226'/%3E%3Ccircle cx='130' cy='250' r='4'/%3E%3Ccircle cx='150' cy='250' r='4'/%3E%3Cpath d='M130 270 Q140 280 150 270' fill='none' stroke='%23D65A5A' stroke-width='4'/%3E%3Crect x='105' y='290' width='70' height='60' rx='12' fill='%23FF8B94'/%3E%3Ccircle cx='350' cy='250' r='40' fill='%23E9B58C'/%3E%3Cpath d='M315 240 Q315 200 350 210 Q385 215 385 245' fill='%233B2921'/%3E%3Ccircle cx='340' cy='250' r='4'/%3E%3Ccircle cx='360' cy='250' r='4'/%3E%3Cpath d='M340 270 Q350 280 360 270' fill='none' stroke='%23D65A5A' stroke-width='4'/%3E%3Crect x='315' y='290' width='70' height='60' rx='12' fill='%23FFD966'/%3E%3C/svg%3E"
+                 alt="Cartoon teacher teaching children">
+            <div class="gallery-caption">Learning together</div>
+        </div>
+
+        <!-- CARTOON 3: CREATIVE ACTIVITIES -->
+        <div class="gallery-item gallery-three">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23FFE7F0'/%3E%3Crect x='65' y='160' width='370' height='130' rx='20' fill='%23D6B88C'/%3E%3Crect x='100' y='180' width='300' height='95' rx='10' fill='%23FFF9E6'/%3E%3Cpath d='M170 240 L205 195 L240 240 Z' fill='%23FF8B94'/%3E%3Ccircle cx='290' cy='220' r='30' fill='%23FFD966'/%3E%3Cpath d='M290 180 L290 260 M250 220 L330 220 M262 192 L318 248 M318 192 L262 248' stroke='%23FF8B94' stroke-width='5'/%3E%3Ccircle cx='150' cy='100' r='40' fill='%23F5C49A'/%3E%3Cpath d='M115 90 Q115 55 150 60 Q180 65 185 95' fill='%236B4226'/%3E%3Ccircle cx='140' cy='100' r='4'/%3E%3Ccircle cx='160' cy='100' r='4'/%3E%3Cpath d='M140 120 Q150 130 160 120' fill='none' stroke='%23D65A5A' stroke-width='4'/%3E%3Crect x='115' y='140' width='70' height='65' rx='15' fill='%235D9CEC'/%3E%3Ccircle cx='350' cy='100' r='40' fill='%23E9B58C'/%3E%3Cpath d='M315 90 Q315 55 350 60 Q380 65 385 95' fill='%233B2921'/%3E%3Ccircle cx='340' cy='100' r='4'/%3E%3Ccircle cx='360' cy='100' r='4'/%3E%3Cpath d='M340 120 Q350 130 360 120' fill='none' stroke='%23D65A5A' stroke-width='4'/%3E%3Crect x='315' y='140' width='70' height='65' rx='15' fill='%23A8E6CF'/%3E%3C/svg%3E"
+                 alt="Cartoon children doing creative art">
+            <div class="gallery-caption">Creative little minds</div>
+        </div>
+
+        <!-- CARTOON 4: HAPPY DAYCARE -->
+        <div class="gallery-item gallery-four">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect width='500' height='350' fill='%23E8FFE8'/%3E%3Crect x='90' y='80' width='320' height='230' rx='20' fill='%23FFD9A0'/%3E%3Cpath d='M70 100 L250 30 L430 100 Z' fill='%23FF8B94'/%3E%3Crect x='190' y='180' width='120' height='130' rx='15' fill='%235D9CEC'/%3E%3Crect x='115' y='130' width='70' height='70' rx='10' fill='%23FFFFFF'/%3E%3Crect x='315' y='130' width='70' height='70' rx='10' fill='%23FFFFFF'/%3E%3Crect x='125' y='140' width='50' height='50' fill='%23B8E0FF'/%3E%3Crect x='325' y='140' width='50' height='50' fill='%23B8E0FF'/%3E%3Ccircle cx='250' cy='120' r='30' fill='%23FFD966'/%3E%3Ccircle cx='240' cy='115' r='4'/%3E%3Ccircle cx='260' cy='115' r='4'/%3E%3Cpath d='M240 130 Q250 140 260 130' fill='none' stroke='%23D65A5A' stroke-width='4'/%3E%3Ccircle cx='70' cy='280' r='25' fill='%23FF8B94'/%3E%3Ccircle cx='430' cy='280' r='25' fill='%23A8E6CF'/%3E%3Ccircle cx='50' cy='60' r='20' fill='%23FFD966'/%3E%3Ccircle cx='450' cy='60' r='20' fill='%23B8E0FF'/%3E%3C/svg%3E"
+                 alt="Cartoon daycare house">
+            <div class="gallery-caption">A place to grow</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ENROLLMENT -->
+<section class="enrollment" id="register">
+
+    <div class="enrollment-art">
+        <div class="enrollment-emoji">👩‍🏫</div>
+        <div class="enrollment-emoji2">👧🏻👦🏻</div>
+        <div class="enrollment-emoji3">🎈🌟</div>
+    </div>
+
+    <div class="enrollment-content">
+        <span class="section-label">LET'S GET STARTED</span>
+        <h2>Ready for a fun<br><span>learning journey?</span></h2>
+
+        <p>
+            Give your child a joyful learning experience.
+            Join MOMO and let little dreams grow!
+        </p>
+
+        <a href="#services" class="btn-primary">Enquire & Register →</a>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<footer id="contact">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <h2 class="logo">MOMO<span>♥</span></h2>
+            <p>Daycare & Tuition</p>
+            <p>Where little minds blossom!</p>
+        </div>
+
+        <div>
+            <h3>Our Programs</h3>
+            <p>Daycare</p>
+            <p>Tuition</p>
+            <p>Hindi</p>
+            <p>Abacus</p>
+            <p>Phonics</p>
+            <p>Keyboard</p>
+        </div>
+
+        
+<div>
+
+    <h3>Get in Touch</h3>
+
+    <p>
+        Thank you for registering with MOMO Daycare & Tuition! 💗
+    </p>
+
+    <p>
+        After completing your registration, we will contact you 
+        soon to confirm the details.
+    </p>
+
+    <p>
+        We look forward to welcoming you and your little ones! 😊
+    </p>
+</div>
+
+
+    <div class="footer-bottom">
+        <p>© 2026 MOMO Daycare & Tuition. Made with ♥ for little learners.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

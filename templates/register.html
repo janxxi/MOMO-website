@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOMO Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        body {
+            background: #fff8f0;
+            font-family: Arial, sans-serif;
+        }
+
+        .registration-container {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #e98b68;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #777;
+        }
+
+        h3 {
+            color: #e98b68;
+            margin-top: 30px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        select[multiple] {
+            min-height: 150px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 30px;
+            padding: 15px;
+            background: #f29b78;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e67e58;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #e98b68;
+            text-decoration: none;
+        }
+
+        @media(max-width:600px) {
+            .registration-container {
+                margin: 15px;
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="registration-container">
+
+    <h1>🌸 MOMO Registration 🌸</h1>
+    <p class="subtitle">Register your child for {{ course }}!</p>
+
+    <form action="/submit_registration" method="POST">
+
+        <input type="hidden" name="course" value="{{ course }}">
+
+        <!-- DAYCARE FORM -->
+        {% if course|lower == "daycare" %}
+
+            <h3>🧒 Child Details</h3>
+
+            <label>Child's Name</label>
+            <input type="text" name="student_name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" min="1" max="18" required>
+
+            <label>Date of Joining</label>
+            <input type="date" name="joining_date" required>
+
+            <label>From Time</label>
+            <input type="time" name="from_time" required>
+
+            <label>To Time</label>
+            <input type="time" name="to_time" required>
+
+            <h3>👨‍👩‍👧 Parent Details</h3>
+
+            <label>Mother's Name</label>
+            <input type="text" name="mother_name" required>
+
+            <label>Mother's Phone Number</label>
+            <input type="tel" name="mother_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Father's Name</label>
+            <input type="text" name="father_name" required>
+
+            <label>Father's Phone Number</label>
+            <input type="tel" name="father_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+
+        <!-- TUITION FORM -->
+        {% elif course|lower == "tuition" %}
+
+            <h3>📚 Student Details</h3>
+
+            <label>Student Name</label>
+            <input type="text" name="student_name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" min="1" max="18" required>
+
+            <label>Board</label>
+            <select name="board" required>
+                <option value="">Select Board</option>
+                <option>CBSE</option>
+                <option>State Board</option>
+            </select>
+
+            <label>Standard</label>
+            <select name="standard" required>
+                <option value="">Select Standard</option>
+                <option>Pre-KG</option>
+                <option>LKG</option>
+                <option>UKG</option>
+                {% for n in range(1,11) %}
+                <option>{{ n }}th Standard</option>
+                {% endfor %}
+            </select>
+
+            <label>School Name</label>
+            <input type="text" name="school_name" required>
+
+            <label>Subjects (You can select multiple subjects)</label>
+            <select name="subjects" multiple required>
+                <option>Tamil</option>
+                <option>English</option>
+                <option>Maths</option>
+                <option>Science</option>
+                <option>Social Science</option>
+                <option>Hindi</option>
+                <option>Other</option>
+                <option>All Subjects</option>
+            </select>
+
+            <label>Focus Area</label>
+            <select name="focus_area" required>
+                <option value="">Select Focus Area</option>
+                <option>Homework Assistance</option>
+                <option>Exam Preparation</option>
+                <option>Concept Understanding</option>
+            </select>
+
+            <h3>👨‍👩‍👧 Parent Details</h3>
+
+            <label>Mother's Name</label>
+            <input type="text" name="mother_name" required>
+
+            <label>Mother's Phone Number</label>
+            <input type="tel" name="mother_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Father's Name</label>
+            <input type="text" name="father_name" required>
+
+            <label>Father's Phone Number</label>
+            <input type="tel" name="father_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+
+        <!-- HINDI FORM -->
+        {% elif course|lower in ["hindi", "hindi basics"] %}
+
+            <h3>📖 Student Details</h3>
+
+            <label>Student Name</label>
+            <input type="text" name="student_name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" min="1" max="18" required>
+
+            <label>Standard</label>
+            <input type="text" name="standard" required>
+
+            <label>Hindi Level</label>
+            <select name="hindi_level" required>
+                <option value="">Select Level</option>
+                <option>Beginner</option>
+                <option>Basic</option>
+                <option>Intermediate</option>
+            </select>
+
+            <label>Exam Preparation</label>
+            <select name="exam_preparation" required>
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+
+            <h3>👨‍👩‍👧 Parent Details</h3>
+
+            <label>Mother's Name</label>
+            <input type="text" name="mother_name" required>
+
+            <label>Mother's Phone Number</label>
+            <input type="tel" name="mother_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Father's Name</label>
+            <input type="text" name="father_name" required>
+
+            <label>Father's Phone Number</label>
+            <input type="tel" name="father_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+
+        <!-- ABACUS FORM -->
+        {% elif course|lower == "abacus" %}
+
+            <h3>🧮 Student Details</h3>
+
+            <label>Student Name</label>
+            <input type="text" name="student_name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" min="1" max="18" required>
+
+            <label>Standard</label>
+            <input type="text" name="standard" required>
+
+            <label>Learning Level</label>
+            <select name="learning_level" required>
+                <option value="">Select Level</option>
+                <option>Beginner</option>
+                <option>Already Learning</option>
+            </select>
+
+            <h3>👨‍👩‍👧 Parent Details</h3>
+
+            <label>Mother's Name</label>
+            <input type="text" name="mother_name" required>
+
+            <label>Mother's Phone Number</label>
+            <input type="tel" name="mother_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Father's Name</label>
+            <input type="text" name="father_name" required>
+
+            <label>Father's Phone Number</label>
+            <input type="tel" name="father_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+
+        <!-- PHONICS FORM -->
+        {% elif course|lower == "phonics" %}
+
+            <h3>🔤 Student Details</h3>
+
+            <label>Student Name</label>
+            <input type="text" name="student_name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" min="1" max="18" required>
+
+            <label>Standard</label>
+            <input type="text" name="standard" required>
+
+            <label>Learning Level</label>
+            <select name="learning_level" required>
+                <option value="">Select Level</option>
+                <option>Beginner</option>
+                <option>Basic Knowledge</option>
+            </select>
+
+            <label>Focus Area</label>
+            <select name="focus_area" required>
+                <option value="">Select Focus Area</option>
+                <option>Letter Sounds</option>
+                <option>Reading</option>
+                <option>Pronunciation</option>
+                <option>Spelling</option>
+            </select>
+
+            <h3>👨‍👩‍👧 Parent Details</h3>
+
+            <label>Mother's Name</label>
+            <input type="text" name="mother_name" required>
+
+            <label>Mother's Phone Number</label>
+            <input type="tel" name="mother_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Father's Name</label>
+            <input type="text" name="father_name" required>
+
+            <label>Father's Phone Number</label>
+            <input type="tel" name="father_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+
+        <!-- KEYBOARD FORM -->
+        {% elif course|lower in ["keyboard", "keyboard / music", "music"] %}
+
+            <h3>🎹 Student Details</h3>
+
+            <label>Student Name</label>
+            <input type="text" name="student_name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" min="1" max="18" required>
+
+            <label>Standard</label>
+            <input type="text" name="standard" required>
+
+            <label>Music Experience</label>
+            <select name="music_experience" required>
+                <option value="">Select Experience</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Already Learning</option>
+            </select>
+
+            <label>Own Keyboard</label>
+            <select name="own_keyboard" required>
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+
+            <!-- Exam Preparation removed from Keyboard Class -->
+
+            <h3>👨‍👩‍👧 Parent Details</h3>
+
+            <label>Mother's Name</label>
+            <input type="text" name="mother_name" required>
+
+            <label>Mother's Phone Number</label>
+            <input type="tel" name="mother_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Father's Name</label>
+            <input type="text" name="father_name" required>
+
+            <label>Father's Phone Number</label>
+            <input type="tel" name="father_phone" pattern="[0-9]{10}" maxlength="10" required>
+
+
+        {% else %}
+
+            <p>Please choose a class from the MOMO homepage.</p>
+
+        {% endif %}
+
+        <h3>💬 Parent's Comments (Optional)</h3>
+
+        <textarea name="comments" rows="4"
+            placeholder="Anything you would like us to know?"></textarea>
+
+        <button type="submit">Submit Registration 🌷</button>
+
+    </form>
+
+    <a href="/" class="back-link">← Back to Home</a>
+
+</div>
+
+</body>
+</html>

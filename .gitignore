@@ -1,0 +1,16 @@
+
+# Excel registration data
+*.xlsx
+*.xls
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Local environment secrets
+.env
